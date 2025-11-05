@@ -1,13 +1,13 @@
 # Reddit API – Cognitive Science (HOT + Keyword Search)
 
 Collects Reddit posts from `r/psychology`, `r/neuroscience`, and `r/CognitiveScience`
-plus keyword searches (“working memory”, “cognitive bias”, “neuroplasticity”), and writes `reddit_data.csv`.
+plus keyword searches (“linguistics”, “anthropology”, “DevelopmentalPsychology”), and writes `reddit_data.csv`.
 
 ## How to run
 1. Create `.env` with:
    REDDIT_CLIENT_ID=...
    REDDIT_CLIENT_SECRET=...
-   REDDIT_USER_AGENT=msba212/1.0 by u/YourUsername
+   REDDIT_USER_AGENT=Test by u/YourUsername
    (A placeholder template is provided as `reddit.env`.)
 
 2. Install deps:
