@@ -1,0 +1,8 @@
+.env
+venv/
+__pycache__/
+.ipynb_checkpoints/
+reddit.env
+*.env
+.ipynb_checkpoints/
+__pycache__/
